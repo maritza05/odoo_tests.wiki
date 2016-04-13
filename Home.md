@@ -29,13 +29,13 @@ make it nicer. For document models Odoo has a presentation style that mimics a
 paper page. The form contains two elements: a <head> , containing action buttons,
 and a <sheet> , containing the data fields:
 
-`<form>
-<header>
-<!-- Buttons go here-->
-</header>
-<sheet>
-<!-- Content goes here: -->
-<field name="name"/>
-<field name="is_done"/>
-</sheet>
-</form>`
+`    <form>
+      <header>
+        <!-- Buttons go here-->
+      </header>
+      <sheet>
+      <!-- Content goes here: -->
+      <field name="name"/>
+      <field name="is_done"/>
+      </sheet>
+    </form>`
