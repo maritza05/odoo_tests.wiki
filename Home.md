@@ -14,11 +14,11 @@ Here we used '.' because is in the same directory, we have to checkout the tree 
 
 ## Making a little interface
 `<openerp>
-<data>
-<menuitem id="menu_todo_task"
-name="To-Do Tasks"
-parent="mail.mail_feeds"
-sequence="20"
-action="action_todo_task" />
-</data>
+    <data>
+        <menuitem id="menu_todo_task"
+        name="To-Do Tasks"
+        parent="mail.mail_feeds"
+        sequence="20"
+        action="action_todo_task" />
+    </data>
 </openerp>`
