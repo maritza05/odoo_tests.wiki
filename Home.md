@@ -15,13 +15,6 @@ Here we used '.' because is in the same directory, we have to checkout the tree 
 ## Making a little interface
 `<openerp>
 	<data>
-               <!-- Action to open To-do Task list -->
-		<act_window id="action_todo_task"
-			name="To-do Task"
-			res_model="todo.task"
-			view_mode="tree,form" />
-
-		<!-- Menu item to open To-do Task list -->
 		<menuitem id="menu_todo_task"
 			name="To-Do Tasks"
 			parent="mail.mail_feeds"
