@@ -15,7 +15,6 @@ Here we used '.' because is in the same directory, we have to checkout the tree 
 ## Making a little interface
 
 `
-<?xml version="1.0"?>
 <openerp>
 	<data>
 
