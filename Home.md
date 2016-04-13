@@ -17,8 +17,7 @@ Here we used '.' because is in the same directory, we have to checkout the tree 
 `
 <openerp>
 	<data>
-
-		<!-- Action to open To-do Task list -->
+               <!-- Action to open To-do Task list -->
 		<act_window id="action_todo_task"
 			name="To-do Task"
 			res_model="todo.task"
