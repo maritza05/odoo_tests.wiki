@@ -13,12 +13,4 @@ After the creation of the module we must tell Odoo to load it in the __init__.py
 Here we used '.' because is in the same directory, we have to checkout the tree directories in the module for make an import statement.
 
 ## Making a little interface
-`<openerp>
-    <data>
-        <menuitem id="menu_todo_task"
-        name="To-Do Tasks"
-        parent="mail.mail_feeds"
-        sequence="20"
-        action="action_todo_task" />
-    </data>
-</openerp>`
+`<menuitem id="menu_todo_task" name="To-Do Tasks" parent="mail.mail_feeds" sequence="20" action="action_todo_task" />`
