@@ -8,34 +8,30 @@ We can add a folder to the addons path with the following line:
 Where custom-addons is the new folder and addons the old one with the original files. 
 
 ## Creating a Module
-After the creation of the module we must tell Odoo to load it in the __init__.py file. We can add the following line:
+* After the creation of the module we must tell Odoo to load it in the __init__.py file. We can add the following line:
 `from . import todo_model`
 Here we used '.' because is in the same directory, we have to checkout the tree directories in the module for make an import statement.
+* The _inherit field is product.product, so we say that it inherits from product. 
+*Next in colums we declare the fields of the Model.
+`'edicion': fields.selection([('imagen', 'Imagen'), ('opcion2', 'Opcion 2'), ('opcion3', 'Opcion 3')], 'Edición')`
+We say here, that we wan't a field named edicion and that is a selection field, in parenthesis we declare all the possible states. First the value of the state, next what we will see in the view.
 
 ## Making a little interface
-`<menuitem id="menu_todo_task" name="To-Do Tasks" parent="mail.mail_feeds" sequence="20" action="action_todo_task" />`
+*First in todo_view.xml we declare a form for the register. 
+`<record id="view_form_todo_task" model="ir.ui.view">`
+*Next we make a reference to the model:
+`<field name="model">specific.product</field>`
 
-The <menuitem> defines a menu item under the Messaging menu (identified by mail.mail_feeds), calling the action_todo_task action, the sequence let us set the order of the menu options. 
+*We call all the attributes in their tags:
+`<field name="ancho"/>` 
+between group tags, so we can get a uniform layout.
 
-Now we need to tell the module to use the new XML data file. That is done in the
-__openerp__.py file using the data attribute. It defines the list of files to be loaded
-by the module.
+*Next in:
+`<act_window id="action_todo_task" name="Producto Personalizado" res_model="specific.product" view_mode="tree,form" />`
 
-`'data': ['todo_view.xml'],`
+We declare an action, the action will open the form that we created before.
 
-##Formatting as a business document
-The above provides a basic form view, but we can make some improvements to
-make it nicer. For document models Odoo has a presentation style that mimics a
-paper page. The form contains two elements: a <head> , containing action buttons,
-and a <sheet> , containing the data fields:
+*And in:
+`<menuitem id="menu _todo_task" name="Nuevo Producto" parent="base.menu_base_partner" sequence="1" action="action_todo_task" />`
 
-`    <form>
-         <header>
-         <!-- Buttons go here-->
-         </header>
-         <sheet>
-         <!-- Content goes here: -->
-         <field name="name"/>
-         <field name="is_done"/>
-        </sheet>
-    </form>    `
+We declare a menu item, it will appear at the left of the screen with the name: Nuevo Producto. In parent we make a reference to "base.menu_partner", that's the ID of the sales menu. In sequence we say that it will appear in the position 1, so will appear at the top with the name "Nuevo Producto". When we selected this item the action will be the explained before. 
