@@ -12,6 +12,7 @@ Where custom-addons is the new folder and addons the old one with the original f
 `from . import todo_model`
 Here we used '.' because is in the same directory, we have to checkout the tree directories in the module for make an import statement.
 * The _inherit field is product.product, so we say that it inherits from product. 
+
 *Next in colums we declare the fields of the Model.
 `'edicion': fields.selection([('imagen', 'Imagen'), ('opcion2', 'Opcion 2'), ('opcion3', 'Opcion 3')], 'Edición')`
 We say here, that we wan't a field named edicion and that is a selection field, in parenthesis we declare all the possible states. First the value of the state, next what we will see in the view.
