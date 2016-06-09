@@ -36,3 +36,7 @@ We declare an action, the action will open the form that we created before.
 `<menuitem id="menu _todo_task" name="Nuevo Producto" parent="base.menu_base_partner" sequence="1" action="action_todo_task" />`
 
 We declare a menu item, it will appear at the left of the screen with the name: Nuevo Producto. In parent we make a reference to "base.menu_partner", that's the ID of the sales menu. In sequence we say that it will appear in the position 1, so will appear at the top with the name "Nuevo Producto". When we selected this item the action will be the explained before. 
+
+## A trick to update the module
+` ./odoo.py -d v9dev -u todo_app `
+This will upload the module right away.
